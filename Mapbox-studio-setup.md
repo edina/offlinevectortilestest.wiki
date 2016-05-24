@@ -1,0 +1,1 @@
+Open the osm-bright.tm2source  and save look to see if edinburgh wire frame exists
