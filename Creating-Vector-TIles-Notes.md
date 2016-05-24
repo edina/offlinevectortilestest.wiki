@@ -40,6 +40,7 @@ Save and exit from nano with Ctrl-O then Ctrl-X. In order for this new configura
 ```
 sudo service postgresql stop
 sudo service postgresql start
+```
 
 
 
