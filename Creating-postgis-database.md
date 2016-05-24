@@ -42,5 +42,25 @@ In the database gis using psql
 murray=# \connect gis 
 select UpdateGeometrySRID('', 'water_polygons', 'way', 900913);
 ```
-updates the geometry srid
+this updates the geometry srid to spherical mercator.
 
+Download Edinburgh sample OSM based data from mapzen
+```
+curl -O https://s3.amazonaws.com/metro-extracts.mapzen.com/edinburgh_scotland.osm.pbf
+```
+
+Use a tool called osm2pgsql to import this data into postgis.
+
+install using
+```
+sudo apt-get install osm2pgsql
+```
+
+You might have to do a reboot restart. If you get an out of memory error in the proceeding steps.
+`sysctl --values vm.overcommit_memory `
+should have a `vm.overcommit value is 0`
+
+Load the Edinburgh data into postgis as follows
+```
+osm2pgsql --create -U postgres --database gis --cache-strategy sparse  --hstore ~/edinburgh_scotland.osm.pbf
+```
