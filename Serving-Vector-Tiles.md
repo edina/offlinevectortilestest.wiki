@@ -116,3 +116,35 @@ Check the result in a browser should get something like this ...
 
 [[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-klokantech-source.png]]
 
+To use you own tile source edit bright-v8.json
+```
+{
+    "version": 8,
+    "name": "Bright",
+    "sources": {
+        "mapbox": {
+            "url": "http://klokantech.tileserver.com/v1/index.json?key=WQ5sRntXphOrWgesmtmU",
+            "type": "vector"
+        }
+    },
+...
+...
+```
+
+Change the url to your own vector tiles metadata json
+Eg
+```
+{{
+    "version": 8,
+    "name": "Bright",
+    "sources": {
+        "mapbox": {
+            "url": "http:///localhost/out-tiles-meta.json",
+            "type": "vector"
+        }
+    },
+...
+```
+Test that your tiles are displayed correctly
+Should get something like this
+[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-local-source.png]]
