@@ -145,6 +145,8 @@ Eg
     },
 ...
 ```
-Test that your tiles are displayed correctly
-Should get something like this
+Test that your tiles are displayed correctly.
+
+Should get something like this...
+
 [[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-local-source.png]]
