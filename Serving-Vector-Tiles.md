@@ -1,4 +1,4 @@
-Install a Vector Tile Server
+###Install a Vector Tile Server
 
 klokantech seem to be experts with vector tiles and have a docker image of their tileserver
 
@@ -41,7 +41,7 @@ http://localhost/tileserver.php#yourMapName/mapboxgl.code
 So in this case
 http://localhost/tileserver.php#out/mapboxgl.code
 
-[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/vector-meta-data-json%20.png]]
+[[https://github.com/edina/offlinevectortilestest/blob/master/wiki-images/vector-meta-data-json%20.png]]
 
 From the generated code copy the tileJSON var into a file (see image above)
 
@@ -114,7 +114,7 @@ map.addControl(new mapboxgl.Navigation());
 
 Check the result in a browser should get something like this ...
 
-[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-klokantech-source.png]]
+[[https://github.com/edina/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-klokantech-source.png]]
 
 To use you own tile source edit bright-v8.json
 ```
@@ -149,4 +149,4 @@ Test that your tiles are displayed correctly.
 
 Should get something like this...
 
-[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-local-source.png]]
+[[https://github.com/edina/offlinevectortilestest/blob/master/wiki-images/mapbox-gl-local-source.png]]
