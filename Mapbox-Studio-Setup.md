@@ -13,18 +13,18 @@ Note this ~/osm-bright.tm2source source defaults to our 'gis database with the p
 Make sure to see if the Edinburgh wire frame exists.
 Should see something like this..
 
-[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/edinburgh-wire-frame.png|alt=Edinburgh wire frame]]
+[[https://github.com/edina/offlinevectortilestest/blob/master/wiki-images/edinburgh-wire-frame.png|alt=Edinburgh wire frame]]
 
 
 Open the up osm-bright.tm2 style in Mapbox Studio and set the source to our osm-bright.tm2source 
 
-[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/change-style-from-default.png]]
+[[https://github.com/edina/offlinevectortilestest/blob/master/wiki-images/change-style-from-default.png]]
 
 
 Check the styles look ok for edinburgh.
 
 
-[[https://github.com/murrayk/offlinevectortilestest/blob/master/wiki-images/edinburgh-studio-style.png]]
+[[https://github.com/edina/offlinevectortilestest/blob/master/wiki-images/edinburgh-studio-style.png]]
 
 
 
