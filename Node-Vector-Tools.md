@@ -58,6 +58,7 @@ nvm install 0.10.33
 nvm use 0.10.33
 cd tl
 npm install
+npm install mbtiles tilelive-tmstyle tilelive-mapbox tilejson tilelive-tmsource
 ```
 
 Install mapbox studio classic and authorise the install(requires a mapbox user account)
